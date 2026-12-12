@@ -1,0 +1,22 @@
+{
+  "name": "MTC",
+  "short_name": "MakeThemCall",
+  "description": "Websites for plumbers, roofers, contractors, painters and excavation contractors. Free homepage preview, $0 upfront design and $19.99/month hosting.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
